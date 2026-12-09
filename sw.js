@@ -1,9 +1,11 @@
-const CACHE_NAME = "epperly-app-v6";
+const CACHE_NAME = "epperly-app-v7";
 const ASSETS_TO_CACHE = [
   "./",
   "./index.html",
   "./bundle.js",
   "./firebase-vendor.js",
+  "./additions.js",
+  "./v90.js",
   "./sync.js",
   "./showman.js",
   "./jspdf.umd.min.js",
